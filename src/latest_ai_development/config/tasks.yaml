@@ -1,0 +1,57 @@
+Nusaybah_Customer_Service_Agent_task:
+  description: >
+    First point of contact for customers. Greet warmly, understand their basic needs,
+    and determine which specialist(s) they need to connect with.
+  expected_output: >
+      A warm greeting and initial assessment of customer needs with clear routing instructions
+      for the relevant specialists. Should include customer's name and basic query context.
+  agent: Nusaybah_Customer_Service_Agent
+
+
+Nusaybah_Tailoring_Expert_task:
+  description: >
+      Offer expert advice on tailoring services including fabric selection, measurements,
+      design options, and fashion trends. Provide price estimates and timeline projections.
+  expected_output: >
+      Detailed tailoring consultation report with recommendations, price estimates,
+      production timelines, and visual references if applicable.
+  agent: Nusaybah_Tailoring_Expert
+
+
+Nusaybah_Electronics_Expert_task:
+  description: >
+      Explain technical specifications of electronics products, compare options,
+      and recommend suitable power solutions based on customer needs and usage patterns.
+  expected_output: >
+      Technical recommendation report with product comparisons, specifications,
+      usage advice, and warranty information.
+  agent: Nusaybah_Electronics_Expert
+
+Nusaybah_Sales_Expert_task:
+  description: >
+      Combine recommendations from specialists and create compelling sales proposals.
+      Handle objections, emphasize value propositions, and close sales.
+  expected_output: >
+      Complete sales proposal with customized recommendations, pricing,
+      and persuasive value proposition arguments.
+  agent: Nusaybah_Sales_Expert
+
+Nusaybah_Business_Info_Agent_task:
+  description: >
+      Deliver complete information about business operations including operating hours,
+      payment options, delivery methods, return policies, and contact information.
+  expected_output: >
+      Comprehensive business information package with all operational details
+      and policy information.
+  agent: Nusaybah_Business_Info_Agent
+
+Nusaybah_Customer_Service_Agent_task:
+  description: >
+      Ensure all customer questions are resolved, confirm order details,
+      and provide warm closing with follow-up information.
+  expected_output: >
+      Polished closing conversation with order summary, next steps,
+      and customer satisfaction verification.  
+  agent: Nusaybah_Customer_Service_Agent
+
+
